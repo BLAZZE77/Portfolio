@@ -1,0 +1,65 @@
+@use "../abstracts/variables" as variable;
+
+
+
+
+
+@media (max-width: 900px) {
+  .projet-grid {
+    grid-template-columns: 1fr;
+  }
+
+   .skills-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+@media (max-width: 768px) { 
+  aside.righthero {
+    display: none;
+  }
+  h1 {
+    font-size: 3.5rem;
+  }
+  
+}
+
+
+@media (max-width: 480px) {
+  .hhero {
+    font-size: 10px;
+  }
+  
+  .aside{
+    display : none
+  }
+
+  .menudesktop
+  {
+    display: none;
+  }
+
+  .menu-container,
+  .menu-container *,
+  .menu-items-container,
+  .menu-items-container * {
+    display: block ;
+}
+
+.card {
+  margin-right: 50px;
+}
+
+.line {
+
+   overflow: hidden;
+   width: 180px;
+}
+
+.interline {
+  overflow: hidden;
+} 
+
+
+}

@@ -1,0 +1,234 @@
+@use "../abstracts/variables" as variable;
+@use "../abstracts/mixins" as mixin;
+
+body { 
+    background-color: variable.$bg-color;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    gap: 10%;
+}
+
+.mainflux {
+    max-width: fulk;
+}
+
+.aside {
+      max-width: 320px;
+}
+
+.hero {
+    display: flex;
+
+    
+    .lefthero {
+        display: flex;
+        flex-direction: column;
+        text-wrap: wrap;
+      
+
+        h1 {
+            max-width: 100%;
+            font-size: 5rem;
+            color: variable.$primary-font-color;
+            font-family: variable.$secondary-semibold;
+
+        }
+
+        .card {
+                 border-bottom-right-radius: 0%;
+            
+             p {
+                color: variable.$primary-font-color;
+                font-family: variable.$primary-medium;
+            }
+
+        }
+       
+    } 
+}
+
+
+.righthero { 
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+          max-width: 580.8px;
+
+        .profil {
+            display: flex;
+            flex-direction: column;
+        
+            .presencecard {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                padding: 1px 5px;
+                border-radius: 12px;
+                background: rgba(0, 0, 0,);
+                border: 1px solid rgba(255, 255, 255, 0.12);   
+                color: #fff;
+                font-family: variable.$primary-medium;
+                font-size: 0.9rem;
+                box-shadow: 0 0 12px rgba(150, 90, 255, 0.15);
+                max-width: 420px;
+
+                p {
+                    margin-left: 10px;
+                }
+            }
+        }
+
+        .imgstatus {
+            height: auto;
+            width: 220px;
+            max-width: 100%;
+            img {
+                max-width: 100%;
+
+            }
+        }
+        .status {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            p{
+                font-size: 1rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+            }
+        }
+        .card {
+            width: 240px;
+            padding: 14px 18px;
+            border-radius: 12px;
+            background: #0b0f15;
+            display: flex;                        
+            align-items: flex-start;
+            gap: 10px;  
+            font-family: variable.$primary-medium;
+            position: relative;
+
+            .cardsvg {
+                margin-top: 0.3rem;
+            }
+
+            .cardcontent {
+                display: flex;
+                flex-direction: column;                
+                .cardtitle {
+                    margin: 0;
+                    font-size: 0.75rem;
+                    color: #9ca3af;            
+                    
+                }
+                .cardvalue {
+                    margin: 0;
+                }
+            }
+        }
+    }
+
+
+
+.aboutme {
+    margin-top: 20px;
+    .aboutme-div{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            .pdf {
+                padding-left: 1000px;
+            }
+
+            p{
+                font-size: 1.5rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+            }
+    }
+
+    .card {
+                font-size: 1rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+    }
+ }   
+
+
+ .experience {
+    margin-top: 20px;
+    .experience-div{
+
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            p{
+                font-size: 1.5rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+            }
+    }
+
+    .card {
+                font-size: 1rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+    }
+ }   
+
+
+.skills-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+  .card {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      
+    }
+}
+
+
+.projet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+    column-gap: 12px;
+    margin-top: 10px;
+
+    .card {
+        background: #111318;
+        border-radius: 16px;
+        overflow: hidden; 
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 200px;
+        padding: 0; 
+        
+        
+        img {
+            margin: 0;
+            width: 100%;
+            height: 100%;      
+            object-fit: cover;    
+            object-position: center;
+        }
+
+        .cardcontent {
+            padding-bottom: 12px;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+    }
+}

@@ -1,0 +1,105 @@
+@use "../abstracts/variables" as variable;
+
+
+.container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 px;
+}
+
+
+
+.secondarycontent {
+ color: variable.$secondary-font-color ;
+} 
+
+
+
+.cursor{
+    position: relative;
+    width: 24em;
+    margin: 0 auto;
+    border-right: 2px solid rgba(255,255,255,.75);
+    font-size: 30px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);    
+}
+
+.typewriter-animation {
+  animation: 
+    typewriter 5s steps(50) 1s 1 normal both, 
+    blinkingCursor 500ms steps(50) infinite normal;
+}
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blinkingCursor{
+  from { border-right-color: rgba(255,255,255,.75); }
+  to { border-right-color: transparent; }
+}
+
+.card {
+  position: relative;       
+  padding: 18px 28px;
+  border-radius: 12px;
+  color: #fff;
+  overflow: hidden;
+
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;                      
+  max-width: 800%;
+
+  background: radial-gradient(circle at top left,
+    rgba(105, 59, 147, 1) 0%,
+    rgba(110, 191, 244, 0.22) 77%,
+    rgba(70, 144, 212, 0.22) 100%
+  );
+  opacity: 0.2;                   
+
+.card > * {
+  position: relative;
+}
+}
+
+.line {
+  width: 280px;
+  height: 2px;
+  background-color : variable.$secondary-font-color;   
+  border-radius: 2px;
+}
+
+    .interligne {
+
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            .nomselection {
+                font-size: 1.5rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+            }
+            p{
+                font-size: 1.5rem;
+                font-family: variable.$primary-medium;
+                color: variable.$primary-font-color;
+            }
+    }
+
+
+ a {
+  white-space: nowrap; 
+ }
+
+ html {
+  scroll-behavior: smooth;
+}
